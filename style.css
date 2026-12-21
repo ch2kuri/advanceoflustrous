@@ -1,0 +1,153 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+    text-decoration: none;
+    color: #000000;
+    font-family: serif;
+}
+
+ol {
+    list-style: none;
+    margin-left: 2vw;
+    margin-top: 3vh;
+    height: 21vh;
+    width: 20vw;
+    border: 2px solid #9a7e03 ;
+    text-align: center;
+    background:linear-gradient(to top right, #9a7e03 40%, #ffffff 40%);
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.상자 a:nth-of-type(2) ol {
+    margin-left: 15vw;
+}
+.상자 a:nth-of-type(3) ol {
+    margin-left: 27vw;
+}
+.상자 a:nth-of-type(4) ol {
+    margin-left: 39vw;
+}
+.상자 a:nth-of-type(5) ol {
+    margin-left: 51vw;
+}
+.상자 a:nth-of-type(6) ol {
+    margin-left: 63vw;
+}
+.상자 a:nth-of-type(7) ol {
+    margin-left: 75vw;
+}
+.상자 a:nth-of-type(8) ol {
+    margin-left: 63vw;
+}
+.상자 a:nth-of-type(9) ol {
+    margin-left: 51vw;
+}
+.상자 a:nth-of-type(10) ol {
+    margin-left: 39vw;
+}
+.상자 a:nth-of-type(11) ol {
+    margin-left: 27vw;
+}
+.상자 a:nth-of-type(12) ol {
+    margin-left: 15vw;
+}
+
+li {
+    padding-left: 0.1vw;
+    padding-top: 0.2vh;
+    font-size: 2.2vw;
+    font-style: bold;
+}
+li:hover {
+    color: #cccccc !important;
+    font-size: 0.8vw;
+    -webkit-text-stroke: 0px !important;
+}
+
+
+li:nth-child(1) {
+    color: #a9e2d1;
+}
+li:nth-child(2) {
+    color: #ecfdc6;
+    -webkit-text-stroke: 0.5px #9a7e03;
+}
+li:nth-child(3) {
+    color: #fefdc5;
+    -webkit-text-stroke: 0.5px #9a7e03;
+}
+li:nth-child(4) {
+    color: #e2b7d5;
+}
+li:nth-child(5) {
+    color: #96b3dd;
+}
+li:nth-child(6) {
+    color: #d49ed0;
+}
+li:nth-child(7) {
+    color: #f3b4ad;
+}
+li:nth-child(8) {
+    color: #8e8fd0;
+}
+li:nth-child(9) {
+    color: #8dcbb4;
+}
+li:nth-child(10) {
+    color: #ffffff;
+    -webkit-text-stroke: 0.5px #9a7e03;
+}
+
+.포스 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.신샤 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.다이아 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.웬트리 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.혼살뼈 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.새로운다리 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.옐로 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.라피스 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.백이년 {
+    letter-spacing: -8px;
+    transform: scaleX(0.6);
+}
+.옛이야기 {
+    letter-spacing: -8px;
+    transform: scaleX(0.6);
+    font-size: 1.8vw;
+}
+.기도기계 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
+.합성진주 {
+    letter-spacing: -5px;
+    transform: scaleX(0.8);
+}
